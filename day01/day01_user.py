@@ -1,0 +1,7 @@
+username=input("你的名字:")
+age=input("你的年纪：")
+phone=input("你的电话：")
+print("============用户信息===========")
+print(f"名字：{username}")
+print(f"年纪：{age}")
+print(f"电话号码：{phone}")
