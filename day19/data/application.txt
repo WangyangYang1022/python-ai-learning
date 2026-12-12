@@ -1,0 +1,56 @@
+[
+  {
+    "application_id": "A001",
+    "applicant_name": "张三",
+    "age": 30,
+    "status": 6,
+    "materials": [
+      "申请表.pdf",
+      "营业执照.pdf"
+    ],
+    "approved": true
+  },
+  {
+    "application_id": "A002",
+    "applicant_name": "李四",
+    "age": 28,
+    "status": 7,
+    "materials": [
+      "申请表.pdf"
+    ],
+    "approved": false
+  },
+  {
+    "application_id": "A003",
+    "applicant_name": "王五",
+    "age": 35,
+    "status": 5,
+    "materials": [
+      "申请表.pdf",
+      "书面方案.pdf"
+    ],
+    "approved": false
+  },
+  {
+    "application_id": "A004",
+    "applicant_name": "赵六",
+    "age": 40,
+    "status": 7,
+    "materials": [
+      "申请表.pdf",
+      "营业执照.pdf"
+    ],
+    "approved": false
+  },
+  {
+    "application_id": "A005",
+    "applicant_name": "钱七",
+    "age": 26,
+    "status": 6,
+    "materials": [
+      "申请表.pdf",
+      "承诺书.pdf"
+    ],
+    "approved": true
+  }
+]
