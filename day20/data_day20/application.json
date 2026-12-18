@@ -1,0 +1,35 @@
+[
+    {
+        "application_id": "a001",
+        "application_name": "zs",
+        "amount": "56",
+        "status": 6,
+        "file": [
+            "a.pdf",
+            "b.pdf",
+            "c.pdf"
+        ]
+    },
+    {
+        "application_id": "a002",
+        "application_name": "ls",
+        "amount": "444",
+        "status": 7,
+        "file": [
+            "备案申请表.pdf",
+            "营业执照.pdf",
+            "书面方案.pdf"
+        ]
+    },
+    {
+        "application_id": "a003",
+        "application_name": "ww",
+        "amount": "77",
+        "status": 7,
+        "file": [
+            "备案申请表.pdf",
+            "营业执照.pdf",
+            "书面方案.pdf"
+        ]
+    }
+]
