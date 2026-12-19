@@ -1,0 +1,10 @@
+2026-12-19 23:56:29,464 DEBUG root 17 <module> logging_demo.py -这是debug
+2026-12-19 23:56:29,464 INFO root 18 <module> logging_demo.py -这是info
+2026-12-19 23:56:29,464 WARNING root 19 <module> logging_demo.py -这是warning
+2026-12-19 23:56:29,464 ERROR root 20 <module> logging_demo.py -这是error
+2026-12-19 23:56:29,464 CRITICAL root 21 <module> logging_demo.py -这是critical
+2026-12-19 23:56:29,464 DEBUG __main__ 23 <module> logging_demo.py -这是debug
+2026-12-19 23:56:29,464 INFO __main__ 24 <module> logging_demo.py -这是info
+2026-12-19 23:56:29,465 WARNING __main__ 25 <module> logging_demo.py -这是warning
+2026-12-19 23:56:29,465 ERROR __main__ 26 <module> logging_demo.py -这是error
+2026-12-19 23:56:29,465 CRITICAL __main__ 27 <module> logging_demo.py -这是critical
