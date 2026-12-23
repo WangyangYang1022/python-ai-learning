@@ -1,6 +1,6 @@
 import pytest
 
-from application_utils import get_status_name
+from application_utils import get_status_name,validate_age
 
 
 def test_get_status_name() -> str:
@@ -27,3 +27,9 @@ def validate_amount(amount:float):
 def test_validate_amount():
     with pytest.raises(ValueError,match='金额不能小于零'):
         validate_amount(-20)
+
+
+
+def test_validate_age():
+    with pytest.raises(ValueError,match='不能小于零'):
+        validate_age(-20)

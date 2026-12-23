@@ -15,3 +15,13 @@ def calculate_fee(amount: float, rate: float = 0.0) -> float:
         raise ValueError("费率不能小于0")
 
     return amount * rate
+
+def validate_age(age:int)->bool:
+    if not isinstance(age,int):
+        raise TypeError('年龄必须是整数')
+    if age<0:
+        raise ValueError('不能小于零')
+    if age<18 or age>60:
+        return False
+    else:
+        return True

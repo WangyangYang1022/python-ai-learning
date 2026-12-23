@@ -21,3 +21,13 @@ print(response_code)
 data=get_request.json()
 print(data)
 
+url_params='https://jsonplaceholder.typicode.com/todos'
+params={'userId':1}
+headers={'accept':'application/json'}
+
+response_params=requests.get(url_params,params=params,headers=headers,timeout=100)
+print(response_params.status_code)
+print(response_params.json())
+print(response_params.text)
+
+
